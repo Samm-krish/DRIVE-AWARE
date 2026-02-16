@@ -1,0 +1,11 @@
+streamlit
+opencv-python-headless
+numpy
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+tensorflow
+pillow
+pydub
+xgboost
